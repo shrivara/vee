@@ -1,0 +1,67 @@
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("fonts/zilla-slab-medium-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: #faf8f2;
+  color: #252820;
+}
+
+body {
+  box-sizing: border-box;
+  width: 352px;
+  margin: 0;
+  padding: 16px 16px 24px;
+  border: 1px solid #ddd7c8;
+  text-align: center;
+}
+
+.title-bar span {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid #ddd7c8;
+  border-radius: 4px;
+  background: #fffdf8;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+.scene img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 7px auto 2px;
+}
+
+h1 {
+  margin: 0 0 7px;
+  font-family: "Zilla Slab", Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+p {
+  max-width: 26ch;
+  margin: 0 auto;
+  color: #585d51;
+  font-size: 14px;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
