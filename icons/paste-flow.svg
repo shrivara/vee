@@ -15,7 +15,7 @@
   <ellipse cx="161" cy="66" rx="150" ry="52" fill="url(#wash)"/>
   <path d="M34 85c35-12 58 2 84 6s70-2 111-10 57-4 61 1c-33 17-73 27-115 28S62 106 34 85Z" fill="#eadcb7" opacity=".43"/>
   <path d="M34 85c35-12 58 2 84 6s70-2 111-10 57-4 61 1c-33 17-73 27-115 28S62 106 34 85Z" fill="url(#flecks)"/>
-  <!-- Pip, a folded-paper courier, on the way to a text field. -->
+  <!-- Vee, a folded-paper courier, on the way to a text field. -->
   <path d="M120 63c15-5 31-11 47-1" fill="none" stroke="#82744e" stroke-width="1.5" stroke-dasharray="3 4.5" stroke-linecap="round"/>
   <path d="m161 54 6 8-10 2" fill="none" stroke="#82744e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <ellipse cx="83" cy="91" rx="23" ry="3.6" fill="#b5a273" opacity=".22"/>

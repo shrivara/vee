@@ -30,7 +30,7 @@ def main():
     if missing:
         raise SystemExit(f"Missing release files: {', '.join(missing)}")
 
-    output = ROOT / "dist" / f"paste-override-{manifest['version']}.zip"
+    output = ROOT / "dist" / f"vee-{manifest['version']}.zip"
     output.parent.mkdir(exist_ok=True)
     with ZipFile(output, "w", compression=ZIP_DEFLATED) as archive:
         for path in sorted(files):
