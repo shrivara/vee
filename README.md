@@ -29,4 +29,4 @@ For a browser smoke test, run `python3 -m http.server 8000 --bind 127.0.0.1` and
 
 See the [privacy policy](PRIVACY.md) for the reason the extension runs on all pages and what data it accesses.
 
-The warm paper palette, slab-serif headline, and illustrated touches take inspiration from [Town](https://www.town.com/). Vee, the folded-paper courier, is an original mascot. [Zilla Slab](fonts/Zilla-Slab-OFL.txt) and [DM Sans](fonts/DM-Sans-OFL.txt) are bundled locally under the SIL Open Font License.
+The popup uses the bundled [Paper Garden theme](theme/VERSION), inspired by [Town](https://www.town.com/). Vee, the folded-paper courier, is an original mascot. [Zilla Slab](theme/fonts/Zilla-Slab-OFL.txt) and [DM Sans](theme/fonts/DM-Sans-OFL.txt) are bundled locally under the SIL Open Font License.

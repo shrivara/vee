@@ -15,14 +15,15 @@ def main():
         "LICENSE",
         "popup.css",
         "icons/paste-flow.svg",
-        "fonts/DM-Sans-OFL.txt",
-        "fonts/Zilla-Slab-OFL.txt",
-        "fonts/dm-sans-latin.woff2",
-        "fonts/zilla-slab-medium-latin.woff2",
+        "theme/paper-garden.css",
+        "theme/VERSION",
+        "theme/LICENSE",
         action["default_popup"],
         *action["default_icon"].values(),
         *manifest["icons"].values(),
     }
+    files.update(path.relative_to(ROOT).as_posix() for path in (ROOT / "theme").rglob("*")
+                 if path.is_file() and not path.name.startswith("."))
     for script in manifest["content_scripts"]:
         files.update(script["js"])
 
