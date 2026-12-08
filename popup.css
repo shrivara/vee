@@ -1,10 +1,10 @@
 .pg-popup {
-  --pg-popup-width: 352px;
-  --pg-title-size: 32px;
-  padding: var(--pg-gutter) var(--pg-gutter) 24px;
-  text-align: center;
+  --pg-banner: #ffcf40;
+  --pg-on-banner: #291449;
+  --pg-banner-type: #4a1ca2;
 }
 
-.scene img { margin: 7px auto 2px; }
-.pg-title { margin-bottom: 7px; }
-main p { max-width: 26ch; margin: 0 auto; text-wrap: pretty; }
+.pg-hero { --pg-title-size: 46px; }
+.pg-hero .pg-art { margin-top: 4px; }
+main { padding: 15px var(--pg-gutter) 22px; }
+main p { max-width: 33ch; margin: 8px 0 0; text-wrap: pretty; }

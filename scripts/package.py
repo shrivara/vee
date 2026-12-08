@@ -15,7 +15,7 @@ def main():
         "LICENSE",
         "popup.css",
         "icons/paste-flow.svg",
-        "theme/paper-garden.css",
+        "theme/sidecut.css",
         "theme/VERSION",
         "theme/LICENSE",
         action["default_popup"],
